@@ -1,0 +1,6 @@
+{
+  "name": "Zoom Video Conferencing Platform",
+  "description": "A professional Zoom clone web application. Create, schedule, and join meetings instantly with real-time audio/video mock streams, persistent SQLite database, interactive drawing whiteboard, participant lists, host controls, and WebSocket multi-user synchronization.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
